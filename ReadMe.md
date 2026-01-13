@@ -1,12 +1,12 @@
-# Atividade Trainee EDROM - Pacote ROS2 "Calculator"
+# Pacote ROS2 "Calculator"
 
-Este repositório contém a solução para a Atividade 2, focada nos conceitos de Serviços e Clientes (Services/Clients) em ROS2.
+Este repositório foca nos conceitos de Serviços e Clientes (Services/Clients) em ROS2.
 
 O projeto foi desenvolvido por **Kauan Machado**.
 
 ## 🎯 Objetivo do Projeto
 
-O objetivo desta atividade é construir um sistema de comunicação síncrona, com requisição e resposta, em ROS2.
+O objetivo é construir um sistema de comunicação síncrona, com requisição e resposta, em ROS2.
 
 O sistema é composto por dois nós:
 **`servidor`**: Um nó que oferece um serviço chamado `/add_two_ints`. Ele aguarda por um pedido contendo dois números inteiros e retorna a soma deles como resposta.
